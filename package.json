@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Ransora DevTrace Lite — Codveda Level 1 development project and task monitoring web application",
-  "author": "Nwokoma Ransom Chidubem (Ransora Digital Studio)",
+  "author": "Nwokoma Ransom Chidubem",
   "engines": {
     "node": ">=22.0.0"
   },
