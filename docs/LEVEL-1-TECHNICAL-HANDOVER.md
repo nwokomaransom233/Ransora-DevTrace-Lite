@@ -2,7 +2,7 @@
 
 - **Project Name:** Ransora DevTrace Lite
 - **Developer:** Nwokoma Ransom Chidubem
-- **Organisation Context:** Ransora Digital Studio *(Note: studio branding strings were omitted from the final Level 1 UI and `README.md` prior to commit `19c9882` per developer decision; retained here as organizational context for Level 2)*
+- **Organisation / Owner:** Nwokoma Ransom Chidubem
 - **Internship Program:** Codveda Technology — Full-Stack Development Internship (`Level 1 — Basic`)
 - **Completed Level 1 Scope:**
   - **Task 1:** Setup Development Environment
