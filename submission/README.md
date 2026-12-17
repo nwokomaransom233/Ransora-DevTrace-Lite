@@ -1,6 +1,7 @@
 # Codveda Level 1 Submission Evidence — Ransora DevTrace Lite
 
 - **Developer:** Nwokoma Ransom Chidubem
+- **Organisation:** Codveda Technologies
 - **Internship:** Codveda Technology — Full-Stack Development Internship (Level 1 — Basic)
 - **Selected Tasks:**
   - **Task 1:** Setup Development Environment

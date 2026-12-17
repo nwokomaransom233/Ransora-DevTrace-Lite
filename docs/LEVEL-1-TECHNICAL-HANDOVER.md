@@ -2,7 +2,7 @@
 
 - **Project Name:** Ransora DevTrace Lite
 - **Developer:** Nwokoma Ransom Chidubem
-- **Organisation / Owner:** Nwokoma Ransom Chidubem
+- **Organisation:** Codveda Technologies
 - **Internship Program:** Codveda Technology — Full-Stack Development Internship (`Level 1 — Basic`)
 - **Completed Level 1 Scope:**
   - **Task 1:** Setup Development Environment
